@@ -1,6 +1,6 @@
 # Distribution Plan
 
-**Last updated:** 2026-11-23
+**Last updated:** 2026-11-30
 **Texts:** all invitation and reminder texts are in `Survey_Invitation.md`. This file holds links, process, rules and tracking only.
 
 ## 1. Current status
@@ -75,15 +75,16 @@ As promised in `Survey_Invitation.md`; any change here must also be made there.
 | ------------ | ------- | ------------------------------- | ---------------------- | ------------------ | ----------------------------- | ------------ | ------------------ | ------------- | ---------------- |
 | AMUE         | FR      | in CSV                          | 178 institutions       | distributed        | reminder                      |              |                    |               | 178              |
 | Arge ZID     | AT      | not on EUNIS                    | 22 institutions        | distributed        | reminder                      |              |                    |               | 43               |
-| ARNES        | SI      | not on EUNIS map                | undefined              | endorsed           | done, reminders: 10/28, 11/18 |              |                    |               |                  |
+| ARNES        | SI      | not on EUNIS map                | undefined              | invited            | done, reminders: 10/28, 11/18 |              |                    |               |                  |
 | Asiera       | IE      | in CSV                          | 9 institutions         | invited            | done, reminders: 11/18        |              |                    |               |                  |
+| BASNET       | BY      | self-initiated (see NextWave D) | undefined              | invited            |                               |              |                    |               |                  |
 | CINECA       | IT      | not on EUNIS map                | 71 HE institutions     | distributed        | done, reminders: 11/03, 11/18 |              |                    |               | 76               |
 | CIO          | DE      | in CSV (not on EUNIS map)       | 56 individuals         | distributed        | -                             |              | yes                |               | 56               |
 | Crue         | ES      | not on EUNIS map                | undefined              | invited            | done, reminders: 10/28, 11/18 |              |                    |               |                  |
 | CSC          | FI      | in CSV                          | undefined              | distributed        | done                          |              |                    |               |                  |
 | CSIESR       | FR      | in CSV                          | 145 institutions       | distributed        | done                          |              |                    |               | smaller EA Group |
 | EUNIS_CZ     | CZ      | in CSV                          | undefined              | distributed        | -                             |              |                    |               | 48+9 = 57        |
-| Newsletter   | CZ      | in CSV (EUNIS_CZ)               | undefined              | -                  |                               |              |                    |               |                  |
+| Newsletter   | CZ      | in CSV (EUNIS_CZ)               | undefined              | invited            |                               |              |                    |               | 211              |
 | EUNIS_SK     | SK      | in CSV                          | 20 full + 1 associate  | endorsed           | done, reminders: 10/28, 11/18 |              |                    |               |                  |
 | Funidata     | FI      | in CSV                          | 8 owner organisations  | invited            | reminders: 11/03, 11/18       |              |                    |               |                  |
 | GUnet        | GR      | in CSV                          | 25 universities        | distributed        | reminder                      |              |                    |               | 25               |
@@ -95,34 +96,35 @@ As promised in `Survey_Invitation.md`; any change here must also be made there.
 | UniDig       | SE      | not on EUNIS map                | 38 institutions        | distributed        | -                             |              | yes                |               | 35               |
 | OPI          | PL      | in CSV                          | undefined              | distributed        | -                             |              |                    |               |                  |
 | RASH         | AL      | in CSV                          | undefined              | distributed        | done, reminders: 10/30, 11/18 |              |                    |               |                  |
+| RedIRIS      | ES      | new contact                     | undefined              | invited            |                               |              |                    |               |                  |
 | SWITCH       | CH      | not on EUNIS map                | undefined              | distributed        | -                             |              | yes                |               |                  |
 | SIGMA        | ES      | in CSV                          | 17 universities        | invited            | reminders: 11/03, 11/18       |              |                    |               |                  |
 | Sikt         | NO      | in CSV                          | undefined              | distributed        | -                             |              |                    |               |                  |
 | SRCE         | HR      | in CSV                          | undefined              | distributed        | reminders: 11/03, 11/18       |              |                    |               | 117              |
 | SURF         | NL      | in CSV                          | > 120 institutions     | distributed        | reminder                      |              | yes                |               | 42               |
 | UCISA        | GB      | not on EUNIS map                | undefined              | distributed        | reminder                      |              | yes                |               |                  |
-| Uni          | EE      | in CSV                          | undefined              | endorsed           | done, reminders: 11/03, 11/18 |              |                    |               |                  |
+| EENet        | EE      | in CSV                          | undefined              | invited            | done, reminders: 11/03, 11/18 |              |                    |               |                  |
+| Rectors      | EE      | in CSV                          | undefined              | invited            | -                             |              |                    |               | 6                |
 | Uni          | PT      | in CSV                          | undefined              | invited            | reminders: 11/08, 11/18       |              |                    |               |                  |
-| VLIR         | BE      | in CSV (not on EUNIS map)       | 5 universities         | invited            | reminders: 11/03, 11/18       |              |                    |               |                  |
+| VLIR         | BE      | in CSV (not on EUNIS map)       | 5 universities         | distributed        | reminders: 11/03, 11/18       |              |                    |               |                  |
 | VPC          | LV      | in CSV                          | 4 founders             | invited            | reminders: 11/03, 11/18       |              |                    |               |                  |
 | ZKI          | DE      | in CSV                          | > 250 members          | distributed        | done, reminder                |              | yes                |               |                  |
 | EA SIG DE    | DE      | in CSV                          | 40 members             | distributed        | starting 11/23                |              |                    |               | 43               |
 | EA SIG DK    | DK      | in CSV                          | 8 universities         | invited            | reminders: 11/03, 11/18       |              |                    |               |                  |
 | EA SIG FI    | FI      | in CSV                          | n/a                    | distributed        | starting 11/23                |              |                    |               | 38               |
-| EA SIG EUNIS | EU      | in CSV                          | 98 members             | -                  |                               |              |                    |               |                  |
+| EA SIG EUNIS | EU      | in CSV                          | 98 members             | invited            |                               |              |                    |               |                  |
 | EA Week      | EU      | EA Week                         | n/a                    | -                  |                               |              |                    |               |                  |
 | EUNIS        | EU      | EUNIS secretariat               | n/a                    | -                  |                               |              |                    |               |                  |
-| Projects     | DE      | state projects (Landesprojekte) | BY:7                   | -                  |                               |              |                    |               | 7                |
-| LinkedIn     | FR      | own post                        | n/a                    | -                  |                               |              |                    |               |                  |
+| Projects     | DE      | state projects (Landesprojekte) | BY:7                   | invited            |                               |              |                    |               | 7                |
+| LinkedIn     | FR      | own post                        | n/a                    | distributed        |                               |              |                    |               |                  |
 
-Current Stats - 41 potential channels: ✅ 2026-11-25
-3 not addressed (EUNIS EA SIG + EA Week + EUNIS members)
-5 endorsed (ARNES/SI, EUNIS_SK/SK, HIS/DE, Jisc/GB, Uni/EE)
+Current Stats - 43 potential channels: ✅ 2026-11-30
+2 not addressed (EA Week + EUNIS members)
+3 endorsed (EUNIS_SK/SK, HIS/DE, Jisc/GB) - no response
 3 declined (doubles in SE, NO,  PL)
-8 invited (2xES, IE, PT, BE, LV, DK) - double FI
-19 distributed - 15 countries (AL, AT, CZ, CH, 2xDE, FI, 2xFR, GB, GR, HR, IT, NL, NO, PL, SE, SIGs: FI, DE)
-
-Overall: 24 countries in total - 21 countries participate - missing: SI, SK, EE
+14 invited (BY, DK, EE, ES, IE, LV, PT, SI) - double CZ, DE, EE, ES, FI; EUNIS EA SIG
+21 distributed - 16 countries (AL, AT, BE, CZ, CH, 2xDE, FI, 3xFR, GB, GR, HR, IT, NL, NO, PL, SE, SIGs: FI, DE)
+Overall: 25 countries in total - 24 countries participate - missing: SK
 
 ### 5.1 Contact status in `EUNIS_contacts.csv`
 
@@ -196,6 +198,14 @@ https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_BE=1&Distribution_VLIR=1
 https://fynl.in/0DktfKL
 https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_PT=1&Distribution_Uni=1&main=1
 https://fynl.in/cIshlH
+https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_EE=1&Distribution_EENet=1&main=1
+https://fynl.in/NLagh7vX
+https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_EE=1&Distribution_Rectors=1&main=1
+https://fynl.in/WtGTqhw5
+https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_BY=1&Distribution_BASNET=1&main=1
+https://fynl.in/pEVzK4cR
+https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_ES=1&Distribution_RedIRIS=1&main=1
+https://fynl.in/HS3vrZhX
 
 Additional organisations which also are EUNIS members:
 https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_DE=1&Distribution_CIO=1&main=1
@@ -275,6 +285,10 @@ https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_LV=1&Distribution_VPC=1&
 https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_NO=1&Distribution_Sikt=1&reminder=1
 https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_FI=1&Distribution_Funidata=1&reminder=1
 https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_NO=1&Distribution_HKdir=1&reminder=1
+https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_EE=1&Distribution_EENet=1&reminder=1
+https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_EE=1&Distribution_Rectors=1&reminder=1
+https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_BY=1&Distribution_BASNET=1&reminder=1
+https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_ES=1&Distribution_RedIRIS=1&reminder=1
 https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_DE=1&Distribution_SIG=1&reminder=1
 https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_FI=1&Distribution_SIG=1&reminder=1
 https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_EU=1&Distribution_SIG=1&reminder=1

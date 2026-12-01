@@ -75,9 +75,17 @@ Under the GDPR, you may also have the right to request access to, correction or 
 
 ### What is the survey about, and who runs it?
 
-The survey explores how higher education institutions in Europe adopt and use Enterprise Architecture (EA) and the [Higher Education Reference Model (HERM)](https://www.caudit.edu.au/communities/caudit-higher-education-reference-models/). It covers current practices, use cases, barriers and support needs.
+The survey explores how higher education institutions in Europe adopt and use Enterprise Architecture (EA) and the [Higher Education Reference Models (HERM)](https://www.caudit.edu.au/communities/caudit-higher-education-reference-models/). It covers current practices, use cases, barriers and support needs.
 
 The study is conducted in close connection with the [EUNIS Enterprise Architecture Special Interest Group (EA SIG)](https://eunis.org/task-forces/enterprise-architecture/), which promotes knowledge sharing and the joint development of EA practice across higher education. The findings will be discussed with the EA SIG first and then published to support further community activities.
+
+### What are EA and HERM?
+
+Enterprise Architecture (EA) describes how an institution's goals, activities, data and IT systems relate to each other. Higher education institutions use EA to inform investment decisions, to decide which systems to replace or share, and to avoid duplicated effort.
+
+The [Higher Education Reference Models (HERM)](https://www.caudit.edu.au/communities/caudit-higher-education-reference-models/), published by CAUDIT (the Council of Australasian University Directors of Information Technology), describe the capabilities, processes, data and applications of higher education institutions in a common language. Many institutions use them as a starting point for their EA work.
+
+Together, EA and HERM help institutions plan their digital transformation, and help national networks develop services that can be shared across institutions.
 
 ### What kind of questions can I expect?
 
@@ -104,6 +112,8 @@ Our suggestion: start the survey directly. It shows only what is relevant to you
 ### My institution has no Enterprise Architecture practice. Should I still take part?
 
 Yes, please. Your answers are just as important as those from institutions with an established EA practice. We want a realistic picture of European higher education, not only of the frontrunners. For institutions without EA practice, the survey is noticeably shorter.
+
+You do not need to be an EA specialist to take part. What matters is that you know your institution's IT strategy or how its IT landscape is organised. If someone else knows this better, please forward the survey link.
 
 ### Can several colleagues from my institution take part?
 
