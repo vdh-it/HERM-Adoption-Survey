@@ -1,6 +1,6 @@
 # Distribution Plan
 
-**Last updated:** 2026-11-30
+**Last updated:** 2026-12-01
 **Texts:** all invitation and reminder texts are in `Survey_Invitation.md`. This file holds links, process, rules and tracking only.
 
 ## 1. Current status
@@ -88,9 +88,9 @@ As promised in `Survey_Invitation.md`; any change here must also be made there.
 | EUNIS_SK     | SK      | in CSV                          | 20 full + 1 associate  | endorsed           | done, reminders: 10/28, 11/18 |              |                    |               |                  |
 | Funidata     | FI      | in CSV                          | 8 owner organisations  | invited            | reminders: 11/03, 11/18       |              |                    |               |                  |
 | GUnet        | GR      | in CSV                          | 25 universities        | distributed        | reminder                      |              |                    |               | 25               |
-| HIS          | DE      | in CSV                          | 223 members            | endorsed           | done, reminders: 10/28, 11/18 |              |                    |               |                  |
+| HIS          | DE      | in CSV                          | 223 members            | invited            | done, reminders: 10/28, 11/18 |              |                    |               |                  |
 | HKdir        | NO      | in CSV                          | undefined              | declined -> Sikt   | done                          |              |                    |               |                  |
-| Jisc         | GB      | in CSV                          | undefined              | endorsed           | done, reminders: 10/28, 11/18 |              |                    |               |                  |
+| Jisc         | GB      | in CSV                          | undefined              | invited            | done, reminders: 10/28, 11/18 |              |                    |               |                  |
 | Ladok        | SE      | in CSV                          | 43 institutions        | declined -> UniDig | -                             |              |                    |               |                  |
 | MUCI         | PL      | in CSV                          | > 100 institutions     | declined           | -                             |              |                    |               |                  |
 | UniDig       | SE      | not on EUNIS map                | 38 institutions        | distributed        | -                             |              | yes                |               | 35               |
@@ -104,7 +104,7 @@ As promised in `Survey_Invitation.md`; any change here must also be made there.
 | SURF         | NL      | in CSV                          | > 120 institutions     | distributed        | reminder                      |              | yes                |               | 42               |
 | UCISA        | GB      | not on EUNIS map                | undefined              | distributed        | reminder                      |              | yes                |               |                  |
 | EENet        | EE      | in CSV                          | undefined              | invited            | done, reminders: 11/03, 11/18 |              |                    |               |                  |
-| Rectors      | EE      | in CSV                          | undefined              | invited            | -                             |              |                    |               | 6                |
+| Rectors      | EE      | in CSV                          | undefined              | distributed        | -                             |              |                    |               | 6                |
 | Uni          | PT      | in CSV                          | undefined              | invited            | reminders: 11/08, 11/18       |              |                    |               |                  |
 | VLIR         | BE      | in CSV (not on EUNIS map)       | 5 universities         | distributed        | reminders: 11/03, 11/18       |              |                    |               |                  |
 | VPC          | LV      | in CSV                          | 4 founders             | invited            | reminders: 11/03, 11/18       |              |                    |               |                  |
@@ -112,18 +112,18 @@ As promised in `Survey_Invitation.md`; any change here must also be made there.
 | EA SIG DE    | DE      | in CSV                          | 40 members             | distributed        | starting 11/23                |              |                    |               | 43               |
 | EA SIG DK    | DK      | in CSV                          | 8 universities         | invited            | reminders: 11/03, 11/18       |              |                    |               |                  |
 | EA SIG FI    | FI      | in CSV                          | n/a                    | distributed        | starting 11/23                |              |                    |               | 38               |
-| EA SIG EUNIS | EU      | in CSV                          | 98 members             | invited            |                               |              |                    |               |                  |
+| EA SIG EUNIS | EU      | in CSV                          | 98 members             | distributed        |                               |              |                    |               |                  |
 | EA Week      | EU      | EA Week                         | n/a                    | -                  |                               |              |                    |               |                  |
 | EUNIS        | EU      | EUNIS secretariat               | n/a                    | -                  |                               |              |                    |               |                  |
-| Projects     | DE      | state projects (Landesprojekte) | BY:7                   | invited            |                               |              |                    |               | 7                |
+| Projects     | DE      | state projects (Landesprojekte) | BY:7                   | distributed        |                               |              |                    |               | 7                |
 | LinkedIn     | FR      | own post                        | n/a                    | distributed        |                               |              |                    |               |                  |
 
-Current Stats - 43 potential channels: ✅ 2026-11-30
+Current Stats - 43 potential channels: ✅ 2026-12-01
 2 not addressed (EA Week + EUNIS members)
-3 endorsed (EUNIS_SK/SK, HIS/DE, Jisc/GB) - no response
+1 endorsed (EUNIS_SK/SK) - no response
 3 declined (doubles in SE, NO,  PL)
-14 invited (BY, DK, EE, ES, IE, LV, PT, SI) - double CZ, DE, EE, ES, FI; EUNIS EA SIG
-21 distributed - 16 countries (AL, AT, BE, CZ, CH, 2xDE, FI, 3xFR, GB, GR, HR, IT, NL, NO, PL, SE, SIGs: FI, DE)
+14 invited (BY, DK, ES, IE, LV, PT, SI) - double CZ, DE, EE, ES, FI, GB
+24 distributed - 17 countries (AL, AT, BE, CZ, CH, 3xDE, EE, FI, 3xFR, GB, GR, HR, IT, NL, NO, PL, SE, SIGs: FI, DE, EUNIS)
 Overall: 25 countries in total - 24 countries participate - missing: SK
 
 ### 5.1 Contact status in `EUNIS_contacts.csv`
