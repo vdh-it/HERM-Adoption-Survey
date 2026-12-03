@@ -71,79 +71,98 @@ As promised in `Survey_Invitation.md`; any change here must also be made there.
 
 "Membership" is taken from `National_Higher_Education_IT_Networks_Europe.md` and is only a rough denominator; replace it with the number the partner reports. "Contact": names and e-mail addresses of contact persons are kept only in `EUNIS_contacts.csv`, which is excluded from Git (`.gitignore`). "in CSV" means a representative is listed there; "not on EUNIS map" means the contact must come from elsewhere.
 
-| Channel      | Country | Contact                         | Membership (inventory) | Invitation sent    | Follow-up due                 | Partner sent | Reached (reported) | Reminder sent | Institutions     |
-| ------------ | ------- | ------------------------------- | ---------------------- | ------------------ | ----------------------------- | ------------ | ------------------ | ------------- | ---------------- |
-| AMUE         | FR      | in CSV                          | 178 institutions       | distributed        | reminder                      |              |                    |               | 178              |
-| Arge ZID     | AT      | not on EUNIS                    | 22 institutions        | distributed        | reminder                      |              |                    |               | 43               |
-| ARNES        | SI      | not on EUNIS map                | undefined              | invited            | done, reminders: 10/28, 11/18 |              |                    |               |                  |
-| Asiera       | IE      | in CSV                          | 9 institutions         | invited            | done, reminders: 11/18        |              |                    |               |                  |
-| BASNET       | BY      | self-initiated (see NextWave D) | undefined              | invited            |                               |              |                    |               |                  |
-| CINECA       | IT      | not on EUNIS map                | 71 HE institutions     | distributed        | done, reminders: 11/03, 11/18 |              |                    |               | 76               |
-| CIO          | DE      | in CSV (not on EUNIS map)       | 56 individuals         | distributed        | -                             |              | yes                |               | 56               |
-| Crue         | ES      | not on EUNIS map                | undefined              | invited            | done, reminders: 10/28, 11/18 |              |                    |               |                  |
-| CSC          | FI      | in CSV                          | undefined              | distributed        | done                          |              |                    |               |                  |
-| CSIESR       | FR      | in CSV                          | 145 institutions       | distributed        | done                          |              |                    |               | smaller EA Group |
-| EUNIS_CZ     | CZ      | in CSV                          | undefined              | distributed        | -                             |              |                    |               | 48+9 = 57        |
-| Newsletter   | CZ      | in CSV (EUNIS_CZ)               | undefined              | invited            |                               |              |                    |               | 211              |
-| EUNIS_SK     | SK      | in CSV                          | 20 full + 1 associate  | endorsed           | done, reminders: 10/28, 11/18 |              |                    |               |                  |
-| Funidata     | FI      | in CSV                          | 8 owner organisations  | invited            | reminders: 11/03, 11/18       |              |                    |               |                  |
-| GUnet        | GR      | in CSV                          | 25 universities        | distributed        | reminder                      |              |                    |               | 25               |
-| HIS          | DE      | in CSV                          | 223 members            | invited            | done, reminders: 10/28, 11/18 |              |                    |               |                  |
-| HKdir        | NO      | in CSV                          | undefined              | declined -> Sikt   | done                          |              |                    |               |                  |
-| Jisc         | GB      | in CSV                          | undefined              | invited            | done, reminders: 10/28, 11/18 |              |                    |               |                  |
-| Ladok        | SE      | in CSV                          | 43 institutions        | declined -> UniDig | -                             |              |                    |               |                  |
-| MUCI         | PL      | in CSV                          | > 100 institutions     | declined           | -                             |              |                    |               |                  |
-| UniDig       | SE      | not on EUNIS map                | 38 institutions        | distributed        | -                             |              | yes                |               | 35               |
-| OPI          | PL      | in CSV                          | undefined              | distributed        | -                             |              |                    |               |                  |
-| RASH         | AL      | in CSV                          | undefined              | distributed        | done, reminders: 10/30, 11/18 |              |                    |               |                  |
-| RedIRIS      | ES      | new contact                     | undefined              | invited            |                               |              |                    |               |                  |
-| SWITCH       | CH      | not on EUNIS map                | undefined              | distributed        | -                             |              | yes                |               |                  |
-| SIGMA        | ES      | in CSV                          | 17 universities        | invited            | reminders: 11/03, 11/18       |              |                    |               |                  |
-| Sikt         | NO      | in CSV                          | undefined              | distributed        | -                             |              |                    |               |                  |
-| SRCE         | HR      | in CSV                          | undefined              | distributed        | reminders: 11/03, 11/18       |              |                    |               | 117              |
-| SURF         | NL      | in CSV                          | > 120 institutions     | distributed        | reminder                      |              | yes                |               | 42               |
-| UCISA        | GB      | not on EUNIS map                | undefined              | distributed        | reminder                      |              | yes                |               |                  |
-| EENet        | EE      | in CSV                          | undefined              | invited            | done, reminders: 11/03, 11/18 |              |                    |               |                  |
-| Rectors      | EE      | in CSV                          | undefined              | distributed        | -                             |              |                    |               | 6                |
-| Uni          | PT      | in CSV                          | undefined              | invited            | reminders: 11/08, 11/18       |              |                    |               |                  |
-| VLIR         | BE      | in CSV (not on EUNIS map)       | 5 universities         | distributed        | reminders: 11/03, 11/18       |              |                    |               |                  |
-| VPC          | LV      | in CSV                          | 4 founders             | invited            | reminders: 11/03, 11/18       |              |                    |               |                  |
-| ZKI          | DE      | in CSV                          | > 250 members          | distributed        | done, reminder                |              | yes                |               |                  |
-| EA SIG DE    | DE      | in CSV                          | 40 members             | distributed        | starting 11/23                |              |                    |               | 43               |
-| EA SIG DK    | DK      | in CSV                          | 8 universities         | invited            | reminders: 11/03, 11/18       |              |                    |               |                  |
-| EA SIG FI    | FI      | in CSV                          | n/a                    | distributed        | starting 11/23                |              |                    |               | 38               |
-| EA SIG EUNIS | EU      | in CSV                          | 98 members             | distributed        |                               |              |                    |               |                  |
-| EA Week      | EU      | EA Week                         | n/a                    | -                  |                               |              |                    |               |                  |
-| EUNIS        | EU      | EUNIS secretariat               | n/a                    | -                  |                               |              |                    |               |                  |
-| Projects     | DE      | state projects (Landesprojekte) | BY:7                   | distributed        |                               |              |                    |               | 7                |
-| LinkedIn     | FR      | own post                        | n/a                    | distributed        |                               |              |                    |               |                  |
+| Channel      | Country | Contact                         | Membership (inventory)  | Invitation sent    | Follow-up due                 | Partner sent | Reached (reported) | Reminder sent | Institutions     |
+| ------------ | ------- | ------------------------------- | ----------------------- | ------------------ | ----------------------------- | ------------ | ------------------ | ------------- | ---------------- |
+| AMRES        | RS      | NREN contacts                   | undefined               | contacted          |                               |              |                    |               |                  |
+| AMUE         | FR      | in CSV                          | 178 institutions        | distributed        | reminder                      |              |                    |               | 178              |
+| Arge ZID     | AT      | not on EUNIS                    | 22 institutions         | distributed        | reminder                      |              |                    |               | 43               |
+| ARNES        | SI      | not on EUNIS map                | undefined               | distributed        | done, reminders: 10/28, 11/18 |              |                    |               |                  |
+| Asiera       | IE      | in CSV                          | 9 institutions          | invited            | done, reminders: 11/18        |              |                    |               |                  |
+| Belnet       | BE      | NREN contacts                   | undefined               | contacted          |                               |              |                    |               |                  |
+| BREN         | BG      | NREN contacts                   | 26 members (early 2024) | contacted          |                               |              |                    |               |                  |
+| CINECA       | IT      | not on EUNIS map                | 71 HE institutions      | distributed        | done, reminders: 11/03, 11/18 |              |                    |               | 76               |
+| CIO          | DE      | in CSV (not on EUNIS map)       | 56 individuals          | distributed        | -                             |              | yes                |               | 56               |
+| Crue         | ES      | not on EUNIS map                | undefined               | invited            | done, reminders: 10/28, 11/18 |              |                    |               |                  |
+| CSC          | FI      | in CSV                          | undefined               | distributed        | done                          |              |                    |               |                  |
+| CSIESR       | FR      | in CSV                          | 145 institutions        | distributed        | done                          |              |                    |               | smaller EA Group |
+| CYNET        | CY      | NREN contacts                   | 14 members              | contacted          |                               |              |                    |               |                  |
+| DeiC         | DK      | NREN contacts                   | 8 universities          | 2B contacted       |                               |              |                    |               |                  |
+| EUNIS_CZ     | CZ      | in CSV                          | undefined               | distributed        | -                             |              |                    |               | 48+9 = 57        |
+| Newsletter   | CZ      | in CSV (EUNIS_CZ)               | undefined               | invited            |                               |              |                    |               | 211              |
+| EUNIS_SK     | SK      | in CSV                          | 20 full + 1 associate   | endorsed           | done, reminders: 10/28, 11/18 |              |                    |               |                  |
+| FCCN         | PT      | NREN contacts                   | undefined               | contacted          |                               |              |                    |               |                  |
+| Funidata     | FI      | in CSV                          | 8 owner organisations   | invited            | reminders: 11/03, 11/18       |              |                    |               |                  |
+| GUnet        | GR      | in CSV                          | 25 universities         | distributed        | reminder                      |              |                    |               | 25               |
+| HIS          | DE      | in CSV                          | 223 members             | invited            | done, reminders: 10/28, 11/18 |              |                    |               |                  |
+| HKdir        | NO      | in CSV                          | undefined               | declined -> Sikt   | done                          |              |                    |               |                  |
+| HUNGARNET    | HU      | NREN contacts                   | undefined               | contacted          |                               |              |                    |               |                  |
+| IZM          | LV      | NREN contacts                   | undefined               | contacted          |                               |              |                    |               |                  |
+| Jisc         | GB      | in CSV                          | undefined               | invited            | done, reminders: 10/28, 11/18 |              |                    |               |                  |
+| KREN         | XK      | NREN contacts                   | 16 member institutions  | contacted          |                               |              |                    |               |                  |
+| Ladok        | SE      | in CSV                          | 43 institutions         | declined -> UniDig | -                             |              |                    |               |                  |
+| LITNET       | LT      | NREN contacts                   | 5 universities          | contacted          |                               |              |                    |               |                  |
+| MARnet       | MK      | NREN contacts                   | undefined               | contacted          |                               |              |                    |               |                  |
+| MUCI         | PL      | in CSV                          | > 100 institutions      | declined           | -                             |              |                    |               |                  |
+| UniDig       | SE      | not on EUNIS map                | 38 institutions         | distributed        | -                             |              | yes                |               | 35               |
+| OPI          | PL      | in CSV                          | undefined               | distributed        | -                             |              |                    |               |                  |
+| RASH         | AL      | in CSV                          | undefined               | distributed        | done, reminders: 10/30, 11/18 |              |                    |               |                  |
+| RedIRIS      | ES      | new contact                     | undefined               | invited            |                               |              |                    |               |                  |
+| RENAM        | MD      | NREN contacts                   | undefined               | contacted          |                               |              |                    |               |                  |
+| RoEduNet     | RO      | NREN contacts                   | undefined               | contacted          |                               |              |                    |               |                  |
+| SANET        | SK      | NREN contacts                   | undefined               | contacted          |                               |              |                    |               |                  |
+| SWITCH       | CH      | not on EUNIS map                | undefined               | distributed        | -                             |              | yes                |               |                  |
+| SIGMA        | ES      | in CSV                          | 17 universities         | invited            | reminders: 11/03, 11/18       |              |                    |               |                  |
+| Sikt         | NO      | in CSV                          | undefined               | distributed        | -                             |              |                    |               |                  |
+| SRCE         | HR      | in CSV                          | undefined               | distributed        | reminders: 11/03, 11/18       |              |                    |               | 117              |
+| SURF         | NL      | in CSV                          | > 120 institutions      | distributed        | reminder                      |              | yes                |               | 42               |
+| UCISA        | GB      | not on EUNIS map                | undefined               | distributed        | reminder                      |              | yes                |               |                  |
+| ULAKBIM      | TR      | NREN contacts                   | undefined               | contacted          |                               |              |                    |               |                  |
+| UIIT         | BY      | self-initiated (see NextWave D) | undefined               | invited            |                               |              |                    |               |                  |
+| EENet        | EE      | in CSV                          | undefined               | invited            | done, reminders: 11/03, 11/18 |              |                    |               |                  |
+| Rectors      | EE      | in CSV                          | undefined               | distributed        | -                             |              |                    |               | 6                |
+| Uni          | PT      | in CSV                          | undefined               | invited            | reminders: 11/08, 11/18       |              |                    |               |                  |
+| URAN         | UA      | NREN contacts                   | undefined               | contacted          |                               |              |                    |               |                  |
+| UTIC         | BA      | NREN contacts                   | undefined               | contacted          |                               |              |                    |               |                  |
+| VLIR         | BE      | in CSV (not on EUNIS map)       | 5 universities          | distributed        | reminders: 11/03, 11/18       |              |                    |               |                  |
+| VPC          | LV      | in CSV                          | 4 founders              | invited            | reminders: 11/03, 11/18       |              |                    |               |                  |
+| ZKI          | DE      | in CSV                          | > 250 members           | distributed        | done, reminder                |              | yes                |               |                  |
+| EA SIG DE    | DE      | in CSV                          | 40 members              | distributed        | starting 11/23                |              |                    |               | 43               |
+| EA SIG DK    | DK      | in CSV                          | 8 universities          | invited            | reminders: 11/03, 11/18       |              |                    |               |                  |
+| EA SIG FI    | FI      | in CSV                          | n/a                     | distributed        | starting 11/23                |              |                    |               | 38               |
+| EA SIG EUNIS | EU      | in CSV                          | 98 members              | distributed        |                               |              |                    |               |                  |
+| EA Week      | EU      | EA Week                         | n/a                     | -                  |                               |              |                    |               |                  |
+| EUNIS        | EU      | EUNIS secretariat               | n/a                     | -                  |                               |              |                    |               |                  |
+| Projects     | DE      | state projects (Landesprojekte) | BY:7                    | distributed        |                               |              |                    |               | 7                |
+| LinkedIn     | FR      | own post                        | n/a                     | distributed        |                               |              |                    |               |                  |
 
-Current Stats - 43 potential channels: ✅ 2026-12-01
+Current Stats - 60 potential channels: ✅ 2026-12-02
 2 not addressed (EA Week + EUNIS members)
 1 endorsed (EUNIS_SK/SK) - no response
+17 contacted (additional NRENs)
 3 declined (doubles in SE, NO,  PL)
-14 invited (BY, DK, ES, IE, LV, PT, SI) - double CZ, DE, EE, ES, FI, GB
-24 distributed - 17 countries (AL, AT, BE, CZ, CH, 3xDE, EE, FI, 3xFR, GB, GR, HR, IT, NL, NO, PL, SE, SIGs: FI, DE, EUNIS)
-Overall: 25 countries in total - 24 countries participate - missing: SK
+13 invited (BY, DK, ES, IE, LV, PT) - double CZ, DE, EE, ES, FI, GB
+25 distributed - 18 countries (AL, AT, BE, CZ, CH, 3xDE, EE, FI, 3xFR, GB, GR, HR, IT, NL, NO, PL, SE, SI; SIGs: FI, DE, EUNIS)
+Overall: 25 countries in total - 24 countries participate - missing: SK (and the NREN wave)
 
 ### 5.1 Contact status in `EUNIS_contacts.csv`
 
 The column **"Distribution status"** in `EUNIS_contacts.csv` holds the current lifecycle state of each contact. Any value other than `not relevant` marks a contact as relevant for the study. The tracking table above keeps dates and numbers; the CSV keeps the current state. Update both when a step of section 3 is done.
 
-| Status                | Meaning                                                                                                                | Set when                              | Next status                                                           |
-| --------------------- | ---------------------------------------------------------------------------------------------------------------------- | ------------------------------------- | --------------------------------------------------------------------- |
-| `not relevant`        | Default. No direct contact planned: institutions (reached through the EUNIS channel), solution providers, test entries | —                                     | —                                                                     |
-| `contact missing`     | Relevant, but no usable address yet                                                                                    | Initial state                         | `to invite` once an address is known, e.g. from the EUNIS secretariat |
-| `to invite`           | Relevant, address available, first mail not yet sent                                                                   | Initial state, or address found       | `invited`                                                             |
-| `invited`             | First mail (Part 1 and 2 of `Survey_Invitation.md`) sent                                                               | Step 2                                | `confirmed`, `declined` or, after about two weeks, `follow-up sent`   |
-| `follow-up sent`      | About one weeks after the invitation without reaction; friendly follow-up sent                                         | Step 5                                | `confirmed`, `declined` or `no response`                              |
-| `confirmed`           | Partner agreed to distribute or announced its mailing date                                                             | Partner reply                         | `distributed`                                                         |
-| `distributed`         | Partner has sent the invitation to its members                                                                         | Partner confirms mailing              | `reminder sent`                                                       |
-| `reminder sent`       | Reminder text (Part 3) and reminder link sent to the partner                                                           | Step 6                                | `final reminder sent`                                                 |
-| `final reminder sent` | Final reminder with closing date sent through the partner                                                              | Step 8                                | `closed`                                                              |
-| `declined`            | Partner will not distribute                                                                                            | Partner reply                         | End state; channel only reached through EUNIS                         |
-| `no response`         | No reaction after the follow-up                                                                                        | About one week after `follow-up sent` | End state; channel only reached through EUNIS                         |
-| `closed`              | Field phase closed; thank-you mail with pointer to the results sent                                                    | Step 9                                | —                                                                     |
+| Status                | Meaning                                                                                                                                           | Set when                              | Next status                                                           |
+| --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------- | --------------------------------------------------------------------- |
+| `not relevant`        | Default. No direct contact planned: institutions (reached through the EUNIS channel), solution providers, test entries                            | —                                     | —                                                                     |
+| `contact missing`     | Relevant, but no usable address yet                                                                                                               | Initial state                         | `to invite` once an address is known, e.g. from the EUNIS secretariat |
+| `to invite`           | Relevant, address available, first mail not yet sent                                                                                              | Initial state, or address found       | `invited`                                                             |
+| `invited`             | First mail (Part 1 and 2 of `Survey_Invitation.md`) sent                                                                                          | Step 2                                | `confirmed`, `declined` or, after about two weeks, `follow-up sent`   |
+| `contacted`           | Partner contacted directly by the EA SIG (e.g. NRENs of the next wave, `NREN_Contacts.md`); equivalent to `endorsed`, but not via the EUNIS Board | Step 2                                | `confirmed`, `declined` or, after about two weeks, `follow-up sent`   |
+| `follow-up sent`      | About one weeks after the invitation without reaction; friendly follow-up sent                                                                    | Step 5                                | `confirmed`, `declined` or `no response`                              |
+| `confirmed`           | Partner agreed to distribute or announced its mailing date                                                                                        | Partner reply                         | `distributed`                                                         |
+| `distributed`         | Partner has sent the invitation to its members                                                                                                    | Partner confirms mailing              | `reminder sent`                                                       |
+| `reminder sent`       | Reminder text (Part 3) and reminder link sent to the partner                                                                                      | Step 6                                | `final reminder sent`                                                 |
+| `final reminder sent` | Final reminder with closing date sent through the partner                                                                                         | Step 8                                | `closed`                                                              |
+| `declined`            | Partner will not distribute                                                                                                                       | Partner reply                         | End state; channel only reached through EUNIS                         |
+| `no response`         | No reaction after the follow-up                                                                                                                   | About one week after `follow-up sent` | End state; channel only reached through EUNIS                         |
+| `closed`              | Field phase closed; thank-you mail with pointer to the results sent                                                                               | Step 9                                | —                                                                     |
 
 **One status carrier per channel:** if a channel has several contacts, the contact we actually write to carries the status; the others are `not relevant` with a note naming the carrier (CSIESR, SRCE). Exception: the SIG channels, where both co-leads are contacted.
 
@@ -202,7 +221,7 @@ https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_EE=1&Distribution_EENet=
 https://fynl.in/NLagh7vX
 https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_EE=1&Distribution_Rectors=1&main=1
 https://fynl.in/WtGTqhw5
-https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_BY=1&Distribution_BASNET=1&main=1
+https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_BY=1&Distribution_UIIT=1&main=1
 https://fynl.in/pEVzK4cR
 https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_ES=1&Distribution_RedIRIS=1&main=1
 https://fynl.in/HS3vrZhX
@@ -226,6 +245,42 @@ https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_FI=1&Distribution_Funida
 https://fynl.in/mZ4Ug4n
 https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_NO=1&Distribution_HKdir=1&main=1
 https://fynl.in/8XiM5hjC
+
+NRENs (next wave, see `NextWave.md`; contacts in `NREN contacts.md`):
+https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_BA=1&Distribution_UTIC=1&main=1
+https://fynl.in/i5FpqB
+https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_BE=1&Distribution_Belnet=1&main=1
+https://fynl.in/1yVZ3X
+https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_BG=1&Distribution_BREN=1&main=1
+https://fynl.in/SDe3ain
+https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_CY=1&Distribution_CYNET=1&main=1
+https://fynl.in/Z1w5wJ
+https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_DK=1&Distribution_DeiC=1&main=1
+https://fynl.in/Jv77AmRs
+https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_HU=1&Distribution_HUNGARNET=1&main=1
+https://fynl.in/ndfei2
+https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_LT=1&Distribution_LITNET=1&main=1
+https://fynl.in/M33lPaq
+https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_LV=1&Distribution_IZM=1&main=1
+https://fynl.in/qw1AfbB
+https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_MD=1&Distribution_RENAM=1&main=1
+https://fynl.in/VsbHJWRb
+https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_MK=1&Distribution_MARnet=1&main=1
+https://fynl.in/n2u8my
+https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_PT=1&Distribution_FCCN=1&main=1
+https://fynl.in/MirDTLw
+https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_RO=1&Distribution_RoEduNet=1&main=1
+https://fynl.in/SiRnVkO
+https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_RS=1&Distribution_AMRES=1&main=1
+https://fynl.in/ofcUjZd4
+https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_SK=1&Distribution_SANET=1&main=1
+https://fynl.in/KqAwCR2
+https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_TR=1&Distribution_ULAKBIM=1&main=1
+https://fynl.in/g11Vfg5
+https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_UA=1&Distribution_URAN=1&main=1
+https://fynl.in/aWSxZlSp
+https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_XK=1&Distribution_KREN=1&main=1
+https://fynl.in/InxQdrZj
 
 Special Interest Groups (expected selection bias, see rule 5):
 https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_DE=1&Distribution_SIG=1&main=1
@@ -287,7 +342,7 @@ https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_FI=1&Distribution_Funida
 https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_NO=1&Distribution_HKdir=1&reminder=1
 https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_EE=1&Distribution_EENet=1&reminder=1
 https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_EE=1&Distribution_Rectors=1&reminder=1
-https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_BY=1&Distribution_BASNET=1&reminder=1
+https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_BY=1&Distribution_UIIT=1&reminder=1
 https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_ES=1&Distribution_RedIRIS=1&reminder=1
 https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_DE=1&Distribution_SIG=1&reminder=1
 https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_FI=1&Distribution_SIG=1&reminder=1
@@ -295,6 +350,25 @@ https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_EU=1&Distribution_SIG=1&
 https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_EU=1&Distribution_EUNIS=1&reminder=1
 https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_DE=1&Distribution_Projects=1&reminder=1
 https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_FR=1&Distribution_LinkedIn=1&reminder=1
+
+NRENs:
+https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_BA=1&Distribution_UTIC=1&reminder=1
+https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_BE=1&Distribution_Belnet=1&reminder=1
+https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_BG=1&Distribution_BREN=1&reminder=1
+https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_CY=1&Distribution_CYNET=1&reminder=1
+https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_DK=1&Distribution_DeiC=1&reminder=1
+https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_HU=1&Distribution_HUNGARNET=1&reminder=1
+https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_LT=1&Distribution_LITNET=1&reminder=1
+https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_LV=1&Distribution_IZM=1&reminder=1
+https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_MD=1&Distribution_RENAM=1&reminder=1
+https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_MK=1&Distribution_MARnet=1&reminder=1
+https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_PT=1&Distribution_FCCN=1&reminder=1
+https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_RO=1&Distribution_RoEduNet=1&reminder=1
+https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_RS=1&Distribution_AMRES=1&reminder=1
+https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_SK=1&Distribution_SANET=1&reminder=1
+https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_TR=1&Distribution_ULAKBIM=1&reminder=1
+https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_UA=1&Distribution_URAN=1&reminder=1
+https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_XK=1&Distribution_KREN=1&reminder=1
 
 Template:
 https://survey.lamapoll.de/EA-and-HERM-Adoption?Country_XX=1&Distribution_XX=1&reminder=1
