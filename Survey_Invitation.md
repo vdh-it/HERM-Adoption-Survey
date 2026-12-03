@@ -172,7 +172,8 @@ We do not ask you to share any contact data with us. Please use only the link be
 
 The consultation is open now. Institutions are asked to respond within three weeks of receiving the request. We announce the closing date at least two weeks in advance.
 
-Participation is voluntary and based on consent under the GDPR; the data controller is SemaLogic, Weimar, Germany. Full information, including a short FAQ, is on a separate page linked from the first page of the survey.
+Participation is voluntary and based on consent under the GDPR; the data controller is SemaLogic, Weimar, Germany.
+More about the survey and data protection: <https://pad.gwdg.de/s/j4qDc67Pae>.
 
 Could you let me know whether [NREN] is able to forward the request, or whom we should contact instead? I am happy to discuss it in a short call.
 
