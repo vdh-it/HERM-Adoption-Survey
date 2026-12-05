@@ -66,6 +66,20 @@
 2. **To add a case study:** Use the template in `docs/templates/case-study-template.md`
 3. **To analyze data:** Use agents specialized in research synthesis (see `AGENTS.md`)
 
+
+## Licences
+
+All data and analysis tools will be published in the [EUNIS Zenodo community](https://zenodo.org/communities/it-in-highered/), together with the questionnaire and the results. Data, questionnaire and results are published under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), the analysis tools as open source under [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html).
+
+| Content | Licence | Licence text |
+|---|---|---|
+| Analysis tools: source code in `tools/` and its tests in `tests/` | GNU Affero General Public License v3.0 (AGPL-3.0) | [`LICENSES/AGPL-3.0.txt`](LICENSES/AGPL-3.0.txt) |
+| Everything else: data, questionnaire, codebook, results and documentation | Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) | [`LICENSES/CC-BY-NC-SA-4.0.txt`](LICENSES/CC-BY-NC-SA-4.0.txt) |
+
+The Higher Education Reference Models (HERM) are published by CAUDIT under CC BY-NC-SA 4.0. Where this repository uses HERM names or codes, the rights in HERM remain with CAUDIT.
+
+The licence texts were taken unchanged from [gnu.org](https://www.gnu.org/licenses/agpl-3.0.txt) and [creativecommons.org](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.txt) on 2026-12-05.
+
 ---
 
 *This project uses AI-assisted research workflows. See [`CLAUDE.md`](./CLAUDE.md) for configuration details.*
