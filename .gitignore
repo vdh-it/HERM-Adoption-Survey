@@ -1,8 +1,44 @@
+# Never for agents or git (AGENTS.md section 3)
 no_agent_access/
 .logs/
+
+# Raw exports and derived data: personal data
 data/
+
+# Contact data and personal working files
 EUNIS_contacts.csv
+NREN_Contacts.md
+send.csv
+draft_contact_*.md
+
+# Working extracts of Survey_Invitation.md (00_Invitation.md, 01_NREN_Invitation.md, backups)
+00_*
+01_*
+Reminder.md
+
+# Internal SIG mails, channel summaries and notes
+EUNIS SIG *.md
+Ideas.md
+
+# Aggregates from real data, not published before the reports
+Duration.md
+
+# Funding drafts (Vietsch Foundation): budget and strategy, not public
+*Vietsch*.md
+
+# Landscape scripts and outputs: migrated to another repository
+landscape/
+
+# External licence material (third-party text, other project)
+HERM-V320-licence-note.md
+Pruefung_HERM_Lizenz_backup.md
+
+# Agent sessions and local settings
+resume*.bash
+.claude/settings.local.json
+
+# Python and tooling
 __pycache__/
 *.py[cod]
-landscape_runs/*/cache/
-00_Invitation.*
+.pytest_cache/
+.venv/
