@@ -859,13 +859,13 @@ Closing text: "Thank you again for your personal support of the global HERM comm
 5. Keep "None" and "Don't know" mutually exclusive with substantive options.
 6. Use identical duration categories for 2.3 and 4.1.
 7. Retain respondent-level and institution-level variables separately.
-8. Flag duplicate institution responses during data cleaning where institution identity is available.
-9. Do not automatically merge conflicting responses from the same institution; define a reconciliation rule before analysis.
+8. Flag duplicate institution responses during data cleaning where institution identity is available. Classify each pair as a repeat attempt of the same person or as different perspectives, with the rule of Analysis Matrix E3 (decided 2026-12-05).
+9. Do not automatically merge conflicting responses from the same institution; define a reconciliation rule before analysis. Reconciliation rule (decided 2026-12-05, Analysis Matrix E3): only a repeat attempt of the same person is combined. The more complete response is kept and may be completed from the other where it has no answer; existing answers are never overwritten. Responses that represent different perspectives are never merged.
 10. Preserve the exact survey version used for every response. We restart survey responses after pre-testing.
 11. Store each row of matrix items (2.2, 4.3) as a separate ordinal variable, keeping the LamaPoll column coding (1 = most advanced stage … 4 = none; 5 = Don't know / n.a., treated as missing).
 12. Remove direct identifiers and technical metadata from the research dataset before any sharing, including sharing within the EA SIG. This covers the contact e-mail (8.1), the LamaPoll participant fields "E-Mail" and "Name", all timestamps ("Datum", "Startzeit", "Endzeit"), device, operating system, browser and referrer. Keep contact details in a separate contact list with restricted access. Before removing timestamps, derive the coarse variable `FIELD_WEEK` (see Analysis Matrix B); keep durations only internally for data-quality checks and drop them before publication. Keep the distribution attributes (channel, reminder) in the research dataset.
 13. Exclude responses with 0.1 = Preview or Leave from the research dataset; keep any feedback given in 9.1 for survey improvement only. Feedback in 9.1 from all respondents is used for survey improvement only and is not published (decided 2026-11-08).
-14. Before publication, coarsen country (1.2) and distribution channel with the thresholds of Analysis Matrix E1: a country is shown only if at least 5 participating institutions come from it, otherwise "Other countries"; a channel is shown only if at least 5 institutions responded through it, otherwise it is pooled into one group of other channels (decided 2026-11-08). The research dataset used internally keeps the uncoarsened values (rule 12).
+14. Before publication, coarsen country and distribution channel with the thresholds of Analysis Matrix E1 (decided 2026-11-08; refined 2026-12-05). The country is taken from 1.2 and, where 1.2 is unanswered, from the country of the survey link if this is unambiguous (`COUNTRY`). A country is shown only if, after data cleaning (rules 8 and 9), at least 5 responses with consent that submitted page 2 come from it, otherwise "Other countries". Responses are counted; as a safeguard for the promise to participants, a country is also pooled if these responses come from fewer than 5 institutions. A channel is shown under the same rule (at least 5 such responses through it, from at least 5 institutions), otherwise it is pooled into one group of other channels. The research dataset used internally keeps the uncoarsened values (1.2, `COUNTRY`, channel; rule 12), for example for peer matching, until they are deleted under rule 15.
 15. No later than six months after the survey closes, delete all data that could identify respondents or institutions: contact e-mail addresses (8.1), LamaPoll participant fields, technical metadata including durations, and institution names (1.1) without permission in 8.2. What remains corresponds to the published dataset. Contact details of respondents who asked for results or follow-up activities in 7.2 are kept until these have taken place (decided 2026-11-08; see `extraInformationWebPage.md`).
 
 ---
@@ -991,6 +991,8 @@ If yes, minimum case counts per country, treatment of uneven national recruitmen
 > We have a few countries where fewer than 10 universities exist. Grouping them into one class might be an option for group-wise comparison.
 
 > Decided (2026-10-08): The minimum size of a country group is 5 participating institutions. All countries with fewer institutions are pooled into one group, "Other countries". This rule is to be re-assessed after the field phase (see Analysis Matrix E1).
+
+> Refined (2026-12-04/05): responses with consent that submitted page 2 are counted, after data cleaning, and a country also needs at least 5 institutions; the country is filled from the link where 1.2 is unanswered and the link is unambiguous (data rule 14, Analysis Matrix E1, `COUNTRY_GROUP`).
 
 ## OI-11 — EA maturity beyond HERM status
 

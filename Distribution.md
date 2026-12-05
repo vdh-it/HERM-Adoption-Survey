@@ -1,6 +1,6 @@
 # Distribution Plan
 
-**Last updated:** 2026-12-01
+**Last updated:** 2026-12-04
 **Texts:** all invitation and reminder texts are in `Survey_Invitation.md`. This file holds links, process, rules and tracking only.
 
 ## 1. Current status
@@ -19,8 +19,8 @@
 - [+] Observe if people give reasons for not participating and consider whether any of these reasons can be changed. ✅ 2026-11-16
 - [ ] Observe the 'Other' categories: is there a missing item that we need to add? ✅ 2026-11-03
 - [ ] Test the raw data: are there any issues that motivate change? ✅ 2026-10-26 (CSV import with ";" works)
-- [ ] Define when to close the survey.
-- [ ] Send reminders with the final date to the channels.
+- [ ] Define the end of the first field phase (cut-off for the first-phase analysis and the EUNIS paper, deadline end of February 2027). The survey itself stays formally open for a second field phase (decided 2026-12-04, rule 8).
+- [ ] Send reminders with the final date of the first phase to the channels.
 
 ---
 
@@ -31,7 +31,7 @@ As promised in `Survey_Invitation.md`; any change here must also be made there.
 - Each partner has its own link; it identifies the channel, never the respondent.
 - Partners are asked to send the invitation **soon** (no fixed date, since invitations go out over several days); members are asked to respond **within three weeks**.
 - Reminder text and reminder link are **not** part of the first mail; we send them when a reminder is due.
-- The closing date is announced **at least two weeks in advance**; the final reminder goes through all channels and the EUNIS mailing lists.
+- The closing date is announced **at least two weeks in advance**; the final reminder goes through all channels and the EUNIS mailing lists. For the first-phase channels, this is the end date of the first phase. The survey stays formally open for the second phase, and late responses through first-phase links are kept (rule 8).
 - Channel-specific results are reported only if **at least 5 institutions** responded through the channel (Analysis Matrix E1).
 - Partners can analyse their channel in the published de-identified dataset; no raw data are shared before publication.
 
@@ -51,7 +51,8 @@ As promised in `Survey_Invitation.md`; any change here must also be made there.
 | 6 | About 2–3 weeks after a partner's mailing | Reminder text (Part 3) and reminder link to the partner; priority for channels below 5 institutions | [OWNER] |
 | 7 | When participation levels off, at the latest after about 6 weeks | Decide the closing date | EA SIG |
 | 8 | At least 2 weeks before closing | Final reminder with closing date via all partners and via EUNIS (`Distribution_EUNIS`, `reminder=1`) | [OWNER], EUNIS |
-| 9 | Closing date | Close survey; export; apply Blueprint data rules 12 and 13 | [OWNER] |
+| 9 | End of first phase | Export (cut-off for the first-phase analysis; record the date here: [DATE]); apply Blueprint data rules 12 and 13 to the analysis copy. The survey is **not** closed (rule 8) | [OWNER] |
+| 10 | End of second phase | Close the survey; final export; apply Blueprint data rules 12 and 13. The deletion period of the privacy information starts here | [OWNER] |
 
 ---
 
@@ -64,6 +65,7 @@ As promised in `Survey_Invitation.md`; any change here must also be made there.
 5. SIG channels are expected to show selection bias; plan a sensitivity analysis without them.
 6. Check the export after the first real responses of each new channel; correct broken links immediately.
 7. Additional channels of an existing partner or outside the partner mailings: newsletters use `Distribution_Newsletter`, social media channels use the platform name (e.g. `Distribution_LinkedIn`). The country parameter distinguishes the activities. In the analysis, all platform channels are merged into the category "SocialNet" (decided 2026-11-23).
+8. **Second field phase (decided 2026-12-04).** The survey stays formally open. Links of the second phase add the attribute `Phase_2`: `?Country_<ISO>=1&Distribution_<NAME>=1&main=1&Phase_2=1` (reminders: `reminder=1&Phase_2=1`). First-phase links stay unchanged (rule 3); a partner that already has a first-phase link gets a new second-phase link with the same channel name. Create the attribute in LamaPoll and test every link before sending (rules 4 and 6). In the analysis, `FIELD_PHASE` = 2 only for links with `Phase_2` (Analysis Matrix B).
 
 ---
 

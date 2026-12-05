@@ -75,13 +75,18 @@
 | `CASE_CANDIDATE` | 3.2, 4.7, 4.8, 4.13, 7.2 | Criteria from Blueprint OI-8: demonstrated outcome (4.7 substantive value), reuse potential (4.13), cross-institutional relevance (coded from 4.8), maturity (3.2 = active or embedded), willingness to share (7.2 sharing/presenting/interview); 7.1 as supporting indicator only | Follow-up case screening |
 | `PEER_MATCH_PROFILE` | 1.3, 1.4, 1.5, 2.1, `EA_COVERAGE_TYPE` (where available), 2.3, 3.2 | Profile vector; only for respondents who selected peer matching in 7.2 and provided an e-mail address in 8.1 | Peer matching (operational, not a research output; see E7) |
 | `DUPLICATE_INSTITUTION_FLAG` | 1.1 and metadata | 1 = institution appears more than once | Data cleaning / sensitivity analysis |
+| `DUPLICATE_TYPE` | `DUPLICATE_INSTITUTION_FLAG`, 1.3–1.8 | For each response of an institution named more than once in 1.1: repeat attempt / perspective / unclear (manual review), by the rule of E3 (decided 2026-12-05) | Data cleaning: repeat attempts are combined, perspectives are kept (Blueprint data rules 8, 9) |
 | `CHANNEL` | LamaPoll attributes `Distribution_*` and `Country_*` | Name of the distribution channel (e.g. ZKI, SURF, EUNIS); "direct / unknown" if no attribute. A channel is identified by the name **together with the country attribute of the link**, because some names recur across countries (e.g. SIG DE / SIG FI, Newsletter CZ) | Channel analysis (RQ31) |
 | `CHANNEL_TYPE` | `CHANNEL` | partner (national or sectoral organisation) / EUNIS / SIG / EA Week / Projects (e.g. German state projects) / Newsletter / SocialNet (all platform channels such as LinkedIn, see `Distribution.md` rule 7) / direct / unknown (decided 2026-11-23) | Comparison of channel types; pooling of small channels |
 | `CHANNEL_WAVE` | LamaPoll attributes `main`, `reminder` | main / reminder / unknown | Effect of reminders; comparison of early and late respondents |
-| `CHANNEL_COUNTRY_MISMATCH` | Country attribute in the link, 1.2 | 1 = link country differs from 1.2 | Detects forwarded links; 1.2 is authoritative for country analyses |
+| `CHANNEL_COUNTRY_MISMATCH` | Country attribute in the link, 1.2 | 1 = link country differs from 1.2; 0 = equal; missing where 1.2 is unanswered or the link country is not unambiguous (see `COUNTRY`) | Detects forwarded links; 1.2 is authoritative for country analyses |
 | `CHANNEL_REACH_RATIO` | `CHANNEL`, membership counts in the network inventory | Participating institutions per channel ÷ member institutions of the channel; missing where the inventory says "membercount undefined" or counts individuals only | Rough order of magnitude of reach per channel (RQ31) |
-| `COUNTRY_GROUP` | 1.2, 1.1, `DUPLICATE_INSTITUTION_FLAG` | Country if at least 5 participating institutions; otherwise "Other countries" (E1) | Country comparisons |
+| `COUNTRY` | 1.2, country attribute in the link, `CHANNEL` | 1.2; where 1.2 is unanswered, the link country if it is unambiguous: exactly one distinct link country other than the neutral `EU` and `XX`, a country listed in 1.2, and no platform channel (`Distribution.md` rule 7). Missing otherwise. 1.2 = "Other" stays "Other" (decided 2026-12-04, E1) | Country of a response for all country analyses |
+| `COUNTRY_SOURCE` | `COUNTRY` | 1.2 / link / missing | Transparency of the link fill-in; sensitivity analysis without it |
+| `COUNTRY_GROUP` | `COUNTRY`, 0.1, page 2, 1.1 | `COUNTRY` if at least 5 responses with consent (0.1 = participate) that submitted page 2 come from that country, counted on the whole cleaned dataset, and these come from at least 5 institutions; otherwise "Other countries". 1.2 = "Other" is never a group of its own (decided 2026-12-04, refined 2026-12-05, E1) | Country comparisons in analysis, reports and figures; replaces the country in the published dataset (Blueprint data rule 14) |
 | `FIELD_WEEK` | LamaPoll start time | Calendar week of the field phase; derived before timestamps are removed (Blueprint data rule 12) | Response curve; link to reminder dates |
+| `FIELD_PHASE` | LamaPoll attribute `Phase_2` in the link (`Distribution.md` rule 8) | 2 = the response came through a second-phase link (attribute `Phase_2`); 1 = all other responses. The survey stays formally open between and during the phases (decided 2026-12-04). Responses through first-phase links that arrive during the second phase therefore keep 1; use `PHASE1_SNAPSHOT` or `FIELD_WEEK` for timing | Results jointly and per phase; comparison of countries with and without EUNIS presence; sensitivity analysis |
+| `PHASE1_SNAPSHOT` | `FIELD_PHASE`, LamaPoll start time, cut-off date of the first-phase analysis | 1 = `FIELD_PHASE` 1 and started before the cut-off of the first-phase analysis (EUNIS paper, February 2027; date to be recorded in `Distribution.md` section 3); 0 = later. Derived before timestamps are removed (Blueprint data rule 12) | Reproduces the first-phase analysis; separates late first-phase responses |
 
 ---
 
@@ -98,6 +103,7 @@
 - Respondent organisational unit distribution
 - Respondent knowledge-of-EA distribution
 - Responses and institutions per distribution channel and wave (`CHANNEL`, `CHANNEL_WAVE`)
+- Responses and institutions per field phase (`FIELD_PHASE`); late first-phase responses (`PHASE1_SNAPSHOT` = 0)
 - Responses and institutions per channel type (`CHANNEL_TYPE`)
 - Rough reach per channel (`CHANNEL_REACH_RATIO`) and countries without any channel
 - Response curve per field week (`FIELD_WEEK`)
@@ -192,15 +198,17 @@ Use only where cell sizes are adequate.
 
 Do not treat country differences as population differences unless recruitment coverage and minimum country-level sample sizes are adequate.
 
-Decided (Blueprint OI-10, 2026-10-08):
+Decided (Blueprint OI-10, 2026-10-08; refined 2026-12-04):
 
-- A country is reported as its own group only if at least **5 participating institutions** from that country are included.
-- All countries below this threshold are pooled into one group, **"Other countries"** (`COUNTRY_GROUP`).
+- **Country of a response (`COUNTRY`, decided 2026-12-04).** Country is taken from 1.2. Only where 1.2 is unanswered is it taken from the link attribute, and only where this is unambiguous: exactly one distinct link country other than the neutral `EU` and `XX`, a country listed in 1.2, and no platform channel (the country parameter of a platform link names the activity, not the audience). `COUNTRY_SOURCE` records the source. Where 1.2 and the link both exist, 1.2 wins (`CHANNEL_COUNTRY_MISMATCH`). Before 2026-12-04, the link attribute was not used for the country at all.
+- **Country groups (`COUNTRY_GROUP`, decided 2026-12-04, refined 2026-12-05).** A country is its own group if at least **5 responses** come from it that have consent (0.1 = participate) and **submitted page 2** (the page of 1.2). They need not have answered the question being analysed. Responses are counted after data cleaning, in which repeat attempts of the same person are combined (E3). The groups are computed on the whole dataset, not on a filtered subset. One variable serves analysis, reports, figures and the published dataset.
+- **Safeguard: at least 5 institutions.** Normally every remaining response comes from a different institution, so counting responses and counting institutions give the same result. Where an institution still contributes several perspectives (E3) and its country therefore has at least 5 responses but fewer than 5 institutions, the country is pooled into "Other countries". This keeps the threshold of 2026-10-08 that participants were told (`extraInformationWebPage.md`, invitations); `tools/derive.py` reports such countries.
+- **Figures** may restrict further (for example a minimum number of answers to the plotted question) but need not.
+- All countries below the threshold are pooled into one group, **"Other countries"**. 1.2 = "Other" is never a group of its own.
 - Institutions are counted with the selection rule of E3 (one response per institution). Responses without an institution name count as one institution each; report how many such responses a country group contains.
-- Country is taken from 1.2, not from the link attribute.
-- The same threshold applies to distribution channels (`CHANNEL`, i.e. name and link country): channel-specific results are reported to a distribution partner only if at least 5 participating institutions responded through its channel (decided 2026-10-08).
+- The same rule applies to distribution channels (`CHANNEL`, i.e. name and link country): at least 5 such responses through the channel, from at least 5 institutions; otherwise the channel is pooled. Channel-specific results are reported to a distribution partner only under this rule (decided 2026-10-08, refined 2026-12-05).
 - Re-assess the threshold and the pooling after the field phase, before any country comparison is reported.
-- The same thresholds apply to the published dataset: `COUNTRY_GROUP` replaces the country, and channels with fewer than 5 participating institutions are pooled (Blueprint data rule 14, decided 2026-11-08). Participants are told this on the additional information page (`extraInformationWebPage.md`).
+- The same thresholds apply to the published dataset: `COUNTRY_GROUP` replaces 1.2 and `COUNTRY`, and small channels are pooled (Blueprint data rule 14, decided 2026-11-08, refined 2026-12-05). The internal research dataset keeps the uncoarsened values, for example for peer matching (E7), until Blueprint data rule 15 applies. Participants are told this on the additional information page (`extraInformationWebPage.md`).
 
 ### E2. Institution-level prevalence estimates
 
@@ -213,7 +221,14 @@ Proposed handling (see Blueprint OI-2):
 1. Primary analysis at respondent level: retain all respondents as independent expert observations.
 2. Institution-level counts (e.g. number of institutions with an operational EA practice): select one response per institution by a predefined rule — highest knowledge in 1.8; if tied, the most complete response.
 3. Report institution-level results as a sensitivity analysis alongside respondent-level results.
-4. Do not reconcile or merge responses. Use the respondent's organisational unit (1.7) to interpret differing answers, especially in 2.1 and 2.2.
+4. Do not reconcile or merge responses of different respondents (perspectives). Use the respondent's organisational unit (1.7) to interpret differing answers, especially in 2.1 and 2.2.
+5. **Repeat attempts of the same person (decided 2026-12-05; Blueprint data rules 8 and 9).** During data cleaning, before country groups are formed, every pair of consented responses with the same explicit institution name in 1.1 is classified (`DUPLICATE_TYPE`). Responses without an institution name are never compared.
+   - *Contradiction:* 1.3, 1.4 or 1.5 answered in both with different substantive options. A missing answer, "Don't know" and "n/a" are not contradictions.
+   - *Agreement:* compared only where answered in both. 1.8 agrees if identical; 1.6 and 1.7 agree if the selections share at least one option (free-text additions ignored).
+   - *Repeat attempt:* no contradiction, and a substantial share of 1.6–1.8 agrees. Proposed threshold (to be confirmed): at least two of the three items are answered in both and all of these agree.
+   - *Perspective:* a contradiction, or a compared item of 1.6–1.8 that does not agree. Both responses are kept (points 1–4).
+   - *Unclear:* every other pair, for example when fewer than two items can be compared. Manual review; the decision and its reason are recorded in the cleaning log.
+   - *Combining a repeat attempt:* the more complete response is kept (more submitted pages; then more answered items; then the later one). Items it left unanswered (no answer, or page not submitted) are taken from the other response. Existing answers, including "Don't know", are never overwritten. An item that the kept response did not see because of its own filter answers is not filled. A missing answer to a filter question is filled only if it leads to the routing the kept response actually took; otherwise manual review. The combined response records which items came from the other response, and the other response leaves the dataset.
 
 ### E4. EA status and coverage profile instead of EA maturity
 
@@ -305,7 +320,7 @@ Before substantive analysis:
 32. Identical submissions from the same institution within a short time (double submission).
 33. Straight-lining in the matrices 2.2 and 4.3 (identical column in every row, especially "Don't know").
 34. Speeders: total duration far below the median of the same routing path. Define the threshold from the field data, not from the pretest, because pretest durations include feedback writing.
-35. Extreme pauses: any page shown longer than 30 min (`Dauer für Seite`). Flag `EXTREME_PAUSE`; exclude the response from all duration statistics, keep its answers. Duration = sum of page durations, not `Beantwortungsdauer`. Pages of 10–30 min are counted, not excluded. Threshold set from field data on 2026-11-03 (clear gap between plausible page times and pauses of hours to days; results identical at 30 and 60 min). Implemented in `qa/duration_stats.py`.
+35. Extreme pauses: any page shown longer than 30 min (`Dauer für Seite`). Flag `EXTREME_PAUSE`; exclude the response from all duration statistics, keep its answers. Duration = sum of page durations, not `Beantwortungsdauer`. Pages of 10–30 min are counted, not excluded. Threshold set from field data on 2026-11-03 (clear gap between plausible page times and pauses of hours to days; results identical at 30 and 60 min). Implemented in `tools/duration.py` (canonical JSONL; replaces `tools/legacy/duration_stats.py`, which works on the raw export and gives the same report).
 
 ---
 

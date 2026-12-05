@@ -1,6 +1,6 @@
 # Survey Invitation for National Organisations — Draft
 
-**Status:** Draft, updated 2026-10-20
+**Status:** Draft, updated 2026-12-05
 **Sender:** Markus von der Heyde, Principal Investigator, on behalf of the EUNIS EA SIG
 **Recipients:** contact persons of the national and sectoral organisations listed in `Distribution.md`
 **Prerequisite:** the endorsement message of the EUNIS Board has been sent to the organisation
@@ -12,6 +12,8 @@ Placeholders: `[ORGANISATION]`, `[CONTACT NAME]`, `[MAIN LINK]`, `[REMINDER LINK
 **First mail to each organisation:** Part 1 and Part 2 only. Part 3 is an internal template; it is sent later, together with the reminder link, when the EA SIG decides that a reminder is due for a channel.
 
 **Next wave (NRENs, see `NextWave.md`), added 2026-11-03, draft for EA SIG review:** first mail to an NREN = Part 4 with Part 5 attached. Part 5 can also be sent directly to official institutional addresses. Notes on use are in Part 6. Additional placeholders: `[NREN]`, `[COUNTRY]`, `[NUMBER]`, `[RESPONSE DATE]`, `[REFERENCE]`, `[SIGNATORY]`. Part 4 is tailored to group A (2026-11-05).
+
+**Follow-up mails to distribution partners (Part 8), added 2026-12-05:** for partners that have not replied or whose sending is not yet confirmed. Additional placeholders: `[NAME]`, `[ORIGINAL SUBJECT]`.
 
 **Request to GÉANT (Part 7), added 2026-11-05, draft:** strategy and alternatives in `NextWave.md` section 6, "Approach to GÉANT". Additional placeholders: `[GÉANT CONTACT]`, `[BOARD MEMBER]`.
 
@@ -286,3 +288,135 @@ SemaLogic · markus.von.der.heyde@semalogic.de
 >
 > If you are interested in supporting this initiative, please reply to Markus von der Heyde (EUNIS EA SIG), markus.von.der.heyde@semalogic.de. You will receive your own survey link and ready-made text for the distribution within your country. You do not need to share any contact data.
 
+---
+
+## Part 8: Follow-up mails to distribution partners (internal)
+
+*Added 2026-12-05 from the former working file `Reminder.md`. These mails go to the partner organisations, not to their members (for members, see Part 3). Update the figures before sending. German versions follow the English ones.*
+
+### 8.1 Partners with status `endorsed` and no reply
+
+Friendly follow-up to the endorsement mail of Evelien Renders (`Endorsement.md`). Sender: Markus von der Heyde, as reply-all in Evelien's thread, so that Evelien stays in CC. Only for channels with status `endorsed` whose endorsement mail is at least one week old.
+
+**Subject:** Re: [ORIGINAL SUBJECT]
+
+Dear [NAME],
+
+last week Evelien Renders wrote to you on behalf of the EUNIS Board about our European survey on Enterprise Architecture and the Higher Education Reference Model (HERM). I lead the survey for the EUNIS EA SIG, and I'd like to share a quick update with you.
+
+The response has been wonderful. About 2/3 of the around 33 national networks we approached have already joined, from Spain to Norway and from the UK to Greece: 20 countries so far. The topic clearly strikes a chord, and the feedback we receive is very positive.
+
+We would love to have [ORGANISATION] on board as well, so that [COUNTRY] is part of this first European picture. A country appears separately in the results once five of its institutions take part, so an invitation from [ORGANISATION] really makes the difference.
+
+All it takes is a short reply with the name of the person who could pass the invitation on to your members. I will then send everything needed: a ready-to-use text and your own survey link.
+
+I look forward to hearing from you!
+
+Best regards,
+Markus
+
+Markus von der Heyde
+Principal Investigator, on behalf of the EUNIS Enterprise Architecture SIG
+
+---
+
+Liebe/r [NAME],
+
+letzte Woche hat sich Evelien Renders im Namen des EUNIS-Vorstands bei Ihnen wegen unserer europäischen Umfrage zu Enterprise Architecture und dem Higher Education Reference Model (HERM) gemeldet. Ich leite die Umfrage für die EUNIS EA SIG und möchte Ihnen kurz berichten, wie es läuft.
+
+Die Resonanz ist großartig. Rund zwei Drittel der etwa 33 nationalen Netzwerke, die wir angesprochen haben, sind bereits dabei, von Spanien bis Norwegen und vom Vereinigten Königreich bis Griechenland: bisher 20 Länder. Das Thema trifft offensichtlich einen Nerv, und die Rückmeldungen sind sehr positiv.
+
+Wir würden uns sehr freuen, auch [ORGANISATION] mit an Bord zu haben, damit [COUNTRY] Teil dieses ersten europäischen Gesamtbilds ist. Ein Land erscheint separat in den Ergebnissen, sobald fünf seiner Einrichtungen teilnehmen. Eine Einladung von [ORGANISATION] macht deshalb wirklich den Unterschied.
+
+Es braucht nur wenig: eine kurze Antwort mit dem Namen der Person, die die Einladung an Ihre Mitglieder weitergeben kann. Ich schicke dann alles Nötige: einen fertigen Text und Ihren eigenen Umfragelink.
+
+Ich freue mich, von Ihnen zu hören!
+
+Viele Grüße
+Markus
+
+Markus von der Heyde
+Principal Investigator, im Auftrag der EUNIS Enterprise Architecture SIG
+
+### 8.2 Short follow-up: was the invitation sent?
+
+For partners that have not replied to earlier mails. Two variants: the first asks whether the invitation was sent to the members, the second whether the organisation wants to take part at all.
+
+Dear [NAME],  
+  
+I would like to get back to you regarding my emails about distributing the EA survey in [COUNTRY]. I have not received any responses yet and am worried that my emails have been discarded as SPAM or have been overlooked.  
+Could you please confirm whether the survey was actually sent to the [ORGANISATION] members?  
+Thank you for your quick reply.  
+
+Best wishes,  
+Markus
+
+---
+
+Dear [NAME],  
+
+I would like to get back to you regarding my emails about distributing the EA survey in [COUNTRY]. I have not received any response yet and am worried that my emails have been discarded as SPAM or have been overlooked.  
+This survey takes an international approach and additionally aims to encourage higher education institutions to engage with Enterprise Architecture as a community.
+
+Could you please confirm whether [ORGANISATION] would like to participate in this EUNIS project and help to distribute it?
+Thank you for your quick reply.  
+
+Best wishes,  
+Markus
+
+### 8.3 Partners with status `invited`: sending not yet confirmed
+
+Friendly nudge to partners who agreed to distribute and received the materials, but whose sending is not yet confirmed. Sender: Markus von der Heyde, as reply in the existing thread with the partner. Not for `Uni` (PT, no partner organisation). Asiera, CINECA, CSIESR and ZKI already had a follow-up: send only if still nothing is known. For VPC (LV, 4 founders) drop the sentence on five institutions.
+
+Do not mention clicks, previews or link statistics. The mail must read correctly for partners who have already sent the invitation.
+
+**Subject:** Re: [ORIGINAL SUBJECT] – EUNIS EA & HERM survey: a short update
+
+Dear [NAME],
+
+thank you again for agreeing to share our Enterprise Architecture and HERM survey with your members. Just a quick update: more than two-thirds of the 33 national networks we approached have joined; 20 countries so far.  The first responses from 10 countries are coming in.
+
+If you have already sent out the invitation, thank you very much! It would help us a lot if you could send us a one-line reply with the date and an **estimate of how many institutions** it reached. We need this information in order to interpret the response rates per country properly.
+
+If it hasn't gone out yet, no problem at all, there is still time. If you could send it within the next two weeks, that would give your members a comfortable amount of time before the survey closes. Whatever is easiest for you works well. What has worked for other networks:
+- Provide a few lines on what your organisation and your members gain: an overview of the community, shared value and barriers, an international comparison.
+- A translation of the invitation, e.g. with [DeepL](https://www.deepl.com/en/translator) and a quick manual review (the questionnaire itself stays in English).
+- Use your existing member mailing lists or newsletter.
+
+You'll find your own short link and the ready-to-use text in my earlier mail. I'm happy to resend them.
+
+One request matters a lot to us: please send the invitation to all your member institutions, even those with no Enterprise Architecture practice. Their responses are equally important because we want a realistic European overview, not just the frontrunners. It is important that we hear from institutions in every country: once five institutions from [COUNTRY] have responded, it will be shown separately in the results. Most respondents finish in about 15 minutes, and several colleagues from the same institution can take part.
+
+Thank you for your support, and please let me know if I can help in any way!
+
+Best regards,
+Markus
+
+Markus von der Heyde
+Principal Investigator, on behalf of the EUNIS Enterprise Architecture SIG
+
+---
+
+Liebe/r [NAME],
+
+nochmals vielen Dank, dass Du Dich bereit erklärt hast, unsere Umfrage zu Enterprise Architecture und HERM an Eure Mitglieder weiterzuleiten. Hier ein kurzes Update: Rund zwei Drittel der 33 nationalen Netzwerke, die wir angesprochen haben, sind dabei, bisher 20 Länder. Die ersten Antworten gehen bereits ein.
+
+Falls Du die Einladung schon verschickt hast: vielen Dank! Es würde uns sehr helfen, wenn Du uns kurz das Datum und eine **Schätzung, wie viele Einrichtungen** die Einladung erhalten haben, schicken könntest. Wir brauchen diese Angaben, um die Rücklaufquoten pro Land richtig einordnen zu können.
+
+Falls die Einladung noch nicht verschickt wurde, ist das überhaupt kein Problem, es ist noch Zeit. Wenn Du sie innerhalb der nächsten zwei Wochen versenden könntest, hätten Eure Mitglieder bequem Zeit, bevor die Umfrage endet. Was für Dich am einfachsten ist, passt. Bei anderen Netzwerken hat gut funktioniert:
+
+- Ein paar Zeilen dazu, was Eure Organisation und Eure Mitglieder davon haben: einen Überblick über die Community, gemeinsamen Nutzen und Hürden, einen internationalen Vergleich.
+- Eine Übersetzung der Einladung, z. B. mit [DeepL](https://www.deepl.com/de/translator) und einer kurzen manuellen Durchsicht (der Fragebogen selbst bleibt auf Englisch).
+- Die bestehenden Mailinglisten oder der Newsletter für Eure Mitglieder.
+
+Euren eigenen Kurzlink und den fertigen Einladungstext findest Du in meiner früheren Mail. Ich schicke sie Dir gern noch einmal.
+
+Eine Bitte ist uns besonders wichtig: Bitte schicke die Einladung an alle Eure Mitgliedseinrichtungen, auch an diejenigen ohne Enterprise-Architecture-Praxis. Deren Antworten sind genauso wichtig, denn wir wollen ein realistisches europäisches Bild und nicht nur die Vorreiter. Jede Einrichtung zählt: Sobald fünf Einrichtungen aus [COUNTRY] geantwortet haben, erscheint [COUNTRY] separat in den Ergebnissen. Die meisten brauchen etwa 15 Minuten, und mehrere Personen aus derselben Einrichtung können teilnehmen.
+
+Vielen Dank für Deine Unterstützung, und sag gern Bescheid, wenn ich irgendwie helfen kann!
+
+Viele Grüße
+Markus
+
+Markus von der Heyde
+Principal Investigator, im Auftrag der EUNIS Enterprise Architecture SIG

@@ -165,7 +165,7 @@ Near the end of the survey, you can select "Receiving the results of this survey
 
 ### Where can I get the data?
 
-All data and analysis tools will be published in the [EUNIS Zenodo community](https://zenodo.org/communities/it-in-highered/), together with the questionnaire and the results, under the licence [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). You can then analyse the data with your own questions, for example for the responses received through your network's survey link, if at least five institutions responded through it.
+All data and analysis tools will be published in the [EUNIS Zenodo community](https://zenodo.org/communities/it-in-highered/), together with the questionnaire and the results. Data, questionnaire and results are published under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), the analysis tools as open source under [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html).
 
 Before publication, we clean the data. Among other things, we remove all contact e-mail addresses, test runs and previews, the names of institutions without explicit permission, and comments on the survey itself (see [How is the data cleaned before analysis and publication?](#How-is-the-data-cleaned-before-analysis-and-publication)).
 
