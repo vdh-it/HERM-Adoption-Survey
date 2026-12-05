@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 SemaLogic
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """
 Lightweight descriptive-stats pass over a survey export shaped like
-qa/synthetic_responses.csv (resp_id + q1_1..q6_3 columns, multi-select
+tools/legacy/synthetic_responses.csv (resp_id + q1_1..q6_3 columns, multi-select
 fields ';'-joined, blank = not shown/not answered).
 
-This is NOT a validity check -- that's qa/eval_survey_flow.py's job
+This is NOT a validity check -- that's tools/legacy/eval_survey_flow.py's job
 (routing consistency, reachability). This script answers a different
 question: "if we ran this on real data, does the shape of the output
 look like something we could report from?" It exercises Goal 1 ("map
@@ -16,9 +18,9 @@ Deliberately stdlib-only (csv + collections.Counter) so it runs
 against a real anonymised export with zero new dependencies -- point
 it at any CSV with the same column names:
 
-    python3 qa/stats_summary.py [path/to/export.csv]
+    python3 tools/legacy/stats_summary.py [path/to/export.csv]
 
-Default: qa/synthetic_responses.csv (synthetic test data).
+Default: tools/legacy/synthetic_responses.csv (synthetic test data).
 """
 
 import csv

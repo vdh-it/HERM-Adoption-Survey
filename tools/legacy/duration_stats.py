@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 SemaLogic
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """
 Completion-time statistics per questionnaire path, as Markdown tables.
 
@@ -27,7 +29,7 @@ Duration = sum of the per-page durations (LamaPoll "Dauer für Seite").
 Only aggregates are printed; no individual responses (AGENTS.md rule 2).
 Groups with fewer than MIN_N usable responses show counts only.
 
-    python3 qa/duration_stats.py [export.csv] [--extreme-page 1800]
+    python3 tools/legacy/duration_stats.py [export.csv] [--extreme-page 1800]
 
 Default: the newest raw export in data/.
 """
@@ -40,7 +42,7 @@ from collections import Counter
 from pathlib import Path
 
 HERE = Path(__file__).parent
-DATA_DIR = HERE.parent / "data"
+DATA_DIR = HERE.parent.parent / "data"  # tools/legacy/ -> repository root
 MIN_N = 3
 LONG_PAGE = 600  # seconds; flagged, not excluded
 BOUNCE_RATE = 5.0  # answer rate in % below which a break-off only passed the consent page

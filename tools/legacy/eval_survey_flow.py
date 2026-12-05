@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 SemaLogic
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """
 QA harness for survey-blueprint.md's branching logic.
 
@@ -17,8 +19,8 @@ routing logic (visibility()) as written in survey-blueprint.md after the
     answered" trigger (2.4/2.5 no longer distinguish anything); it is now
     just 3.6 (HERM maturity) or 4.2 (HERM adoption interest)
 
-Run: python3 qa/eval_survey_flow.py
-Produces: qa/synthetic_responses.csv (24 hand-designed respondents)
+Run: python3 tools/legacy/eval_survey_flow.py
+Produces: tools/legacy/synthetic_responses.csv (24 hand-designed respondents)
 Prints: consistency-check findings + a recombination coverage report.
 """
 

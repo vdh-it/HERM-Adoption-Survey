@@ -1,10 +1,13 @@
+# SPDX-FileCopyrightText: 2026 SemaLogic
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
 import csv
 import sys
 import tempfile
 import unittest
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "qa"))
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tools" / "legacy"))
 import duration_stats as ds
 
 HEADER = [
